@@ -1,0 +1,13 @@
+{
+"version": "0.2.0",
+"configurations": [
+    {
+        "type": "java",
+        "name": "Run Hardware Inventory Manager",
+        "request": "launch",
+        "mainClass": "hardwareinventory.App",
+        "projectName": "Coursework_Project_Java_b487c5e0",
+        "vmArgs": "--enable-native-access=ALL-UNNAMED -Djava.library.path=${workspaceFolder}/native"
+    }
+]
+}
